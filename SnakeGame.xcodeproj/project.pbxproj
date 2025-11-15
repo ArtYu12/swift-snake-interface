@@ -7,13 +7,17 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		BAF514D12EC8F4DA003ACEA7 /* SnakeGameApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAF514D02EC8F4DA003ACEA7 /* SnakeGameApp.swift */; };
 		BAF514D32EC8F4DA003ACEA7 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAF514D22EC8F4DA003ACEA7 /* ContentView.swift */; };
 		BAF514D52EC8F4DB003ACEA7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BAF514D42EC8F4DB003ACEA7 /* Assets.xcassets */; };
 		BAF514D92EC8F4DB003ACEA7 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BAF514D82EC8F4DB003ACEA7 /* Preview Assets.xcassets */; };
-		BAF514E32EC8F4DB003ACEA7 /* SnakeGameTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAF514E22EC8F4DB003ACEA7 /* SnakeGameTests.swift */; };
-		BAF514ED2EC8F4DB003ACEA7 /* SnakeGameUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAF514EC2EC8F4DB003ACEA7 /* SnakeGameUITests.swift */; };
-		BAF514EF2EC8F4DB003ACEA7 /* SnakeGameUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAF514EE2EC8F4DB003ACEA7 /* SnakeGameUITestsLaunchTests.swift */; };
+		BAF514FD2EC8F6D3003ACEA7 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAF514FC2EC8F6D3003ACEA7 /* SettingsView.swift */; };
+		BAF514FF2EC8F6F8003ACEA7 /* GameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAF514FE2EC8F6F8003ACEA7 /* GameView.swift */; };
+		BAF515012EC8F710003ACEA7 /* BoardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAF515002EC8F710003ACEA7 /* BoardView.swift */; };
+		BAF515032EC8F729003ACEA7 /* ResultsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAF515022EC8F729003ACEA7 /* ResultsView.swift */; };
+		BAF515082EC8F7A9003ACEA7 /* GameManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAF515072EC8F7A9003ACEA7 /* GameManager.swift */; };
+		BAF5150A2EC8F7C6003ACEA7 /* ResultsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAF515092EC8F7C6003ACEA7 /* ResultsManager.swift */; };
+		BAF5150D2EC8F7E4003ACEA7 /* GameModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAF5150C2EC8F7E4003ACEA7 /* GameModels.swift */; };
+		BAF515112EC8F864003ACEA7 /* LocalizedStrings.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAF515102EC8F864003ACEA7 /* LocalizedStrings.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -35,16 +39,20 @@
 
 /* Begin PBXFileReference section */
 		BAF514CD2EC8F4DA003ACEA7 /* SnakeGame.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SnakeGame.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		BAF514D02EC8F4DA003ACEA7 /* SnakeGameApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnakeGameApp.swift; sourceTree = "<group>"; };
 		BAF514D22EC8F4DA003ACEA7 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		BAF514D42EC8F4DB003ACEA7 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		BAF514D62EC8F4DB003ACEA7 /* SnakeGame.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SnakeGame.entitlements; sourceTree = "<group>"; };
 		BAF514D82EC8F4DB003ACEA7 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		BAF514DE2EC8F4DB003ACEA7 /* SnakeGameTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SnakeGameTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		BAF514E22EC8F4DB003ACEA7 /* SnakeGameTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnakeGameTests.swift; sourceTree = "<group>"; };
 		BAF514E82EC8F4DB003ACEA7 /* SnakeGameUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SnakeGameUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		BAF514EC2EC8F4DB003ACEA7 /* SnakeGameUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnakeGameUITests.swift; sourceTree = "<group>"; };
-		BAF514EE2EC8F4DB003ACEA7 /* SnakeGameUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnakeGameUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		BAF514FC2EC8F6D3003ACEA7 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		BAF514FE2EC8F6F8003ACEA7 /* GameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameView.swift; sourceTree = "<group>"; };
+		BAF515002EC8F710003ACEA7 /* BoardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoardView.swift; sourceTree = "<group>"; };
+		BAF515022EC8F729003ACEA7 /* ResultsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultsView.swift; sourceTree = "<group>"; };
+		BAF515072EC8F7A9003ACEA7 /* GameManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameManager.swift; sourceTree = "<group>"; };
+		BAF515092EC8F7C6003ACEA7 /* ResultsManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultsManager.swift; sourceTree = "<group>"; };
+		BAF5150C2EC8F7E4003ACEA7 /* GameModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameModels.swift; sourceTree = "<group>"; };
+		BAF515102EC8F864003ACEA7 /* LocalizedStrings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalizedStrings.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -76,8 +84,6 @@
 			isa = PBXGroup;
 			children = (
 				BAF514CF2EC8F4DA003ACEA7 /* SnakeGame */,
-				BAF514E12EC8F4DB003ACEA7 /* SnakeGameTests */,
-				BAF514EB2EC8F4DB003ACEA7 /* SnakeGameUITests */,
 				BAF514CE2EC8F4DA003ACEA7 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -95,8 +101,9 @@
 		BAF514CF2EC8F4DA003ACEA7 /* SnakeGame */ = {
 			isa = PBXGroup;
 			children = (
-				BAF514D02EC8F4DA003ACEA7 /* SnakeGameApp.swift */,
-				BAF514D22EC8F4DA003ACEA7 /* ContentView.swift */,
+				BAF5150B2EC8F7D7003ACEA7 /* Models */,
+				BAF515062EC8F789003ACEA7 /* Managers */,
+				BAF514FB2EC8F6B5003ACEA7 /* Views */,
 				BAF514D42EC8F4DB003ACEA7 /* Assets.xcassets */,
 				BAF514D62EC8F4DB003ACEA7 /* SnakeGame.entitlements */,
 				BAF514D72EC8F4DB003ACEA7 /* Preview Content */,
@@ -112,21 +119,34 @@
 			path = "Preview Content";
 			sourceTree = "<group>";
 		};
-		BAF514E12EC8F4DB003ACEA7 /* SnakeGameTests */ = {
+		BAF514FB2EC8F6B5003ACEA7 /* Views */ = {
 			isa = PBXGroup;
 			children = (
-				BAF514E22EC8F4DB003ACEA7 /* SnakeGameTests.swift */,
+				BAF514D22EC8F4DA003ACEA7 /* ContentView.swift */,
+				BAF514FC2EC8F6D3003ACEA7 /* SettingsView.swift */,
+				BAF514FE2EC8F6F8003ACEA7 /* GameView.swift */,
+				BAF515002EC8F710003ACEA7 /* BoardView.swift */,
+				BAF515022EC8F729003ACEA7 /* ResultsView.swift */,
 			);
-			path = SnakeGameTests;
+			path = Views;
 			sourceTree = "<group>";
 		};
-		BAF514EB2EC8F4DB003ACEA7 /* SnakeGameUITests */ = {
+		BAF515062EC8F789003ACEA7 /* Managers */ = {
 			isa = PBXGroup;
 			children = (
-				BAF514EC2EC8F4DB003ACEA7 /* SnakeGameUITests.swift */,
-				BAF514EE2EC8F4DB003ACEA7 /* SnakeGameUITestsLaunchTests.swift */,
+				BAF515102EC8F864003ACEA7 /* LocalizedStrings.swift */,
+				BAF515072EC8F7A9003ACEA7 /* GameManager.swift */,
+				BAF515092EC8F7C6003ACEA7 /* ResultsManager.swift */,
 			);
-			path = SnakeGameUITests;
+			path = Managers;
+			sourceTree = "<group>";
+		};
+		BAF5150B2EC8F7D7003ACEA7 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				BAF5150C2EC8F7E4003ACEA7 /* GameModels.swift */,
+			);
+			path = Models;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -259,8 +279,15 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BAF514FD2EC8F6D3003ACEA7 /* SettingsView.swift in Sources */,
+				BAF515082EC8F7A9003ACEA7 /* GameManager.swift in Sources */,
+				BAF515032EC8F729003ACEA7 /* ResultsView.swift in Sources */,
 				BAF514D32EC8F4DA003ACEA7 /* ContentView.swift in Sources */,
-				BAF514D12EC8F4DA003ACEA7 /* SnakeGameApp.swift in Sources */,
+				BAF515012EC8F710003ACEA7 /* BoardView.swift in Sources */,
+				BAF514FF2EC8F6F8003ACEA7 /* GameView.swift in Sources */,
+				BAF5150D2EC8F7E4003ACEA7 /* GameModels.swift in Sources */,
+				BAF515112EC8F864003ACEA7 /* LocalizedStrings.swift in Sources */,
+				BAF5150A2EC8F7C6003ACEA7 /* ResultsManager.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -268,7 +295,6 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				BAF514E32EC8F4DB003ACEA7 /* SnakeGameTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -276,8 +302,6 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				BAF514ED2EC8F4DB003ACEA7 /* SnakeGameUITests.swift in Sources */,
-				BAF514EF2EC8F4DB003ACEA7 /* SnakeGameUITestsLaunchTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
